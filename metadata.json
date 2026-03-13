@@ -1,0 +1,5 @@
+{
+  "name": "Clean Dashboard Layout",
+  "description": "A clean, card-based dashboard layout with navigation and content areas, minus the data visualizations.",
+  "requestFramePermissions": []
+}
